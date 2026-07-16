@@ -1,0 +1,20 @@
+[
+  {
+    "id": "8e5bfda3-f158-49c3-b849-596af76aafb8",
+    "name": "Atambek",
+    "email": "atambek.tiger12@gmail.com",
+    "password": "$2b$12$N3lQrP4Uey9gFbLmSczSEeFA9m1NLaQqYYWjJQeoyLGbVDEj0WJCa",
+    "favorites": [],
+    "readingStatuses": [],
+    "createdAt": "2026-04-15T16:44:46.988Z"
+  },
+  {
+    "id": "a11068b5-7be4-49b6-978a-d2f68f929565",
+    "name": "Шамилов",
+    "email": "pgegu@mail.ru",
+    "password": "$2b$12$reyBEoKtjgaIxNaVt.r7uusEsOB7t2FOt95aa0tRmJp2Ka2iSVC/G",
+    "favorites": [],
+    "readingStatuses": [],
+    "createdAt": "2026-05-17T04:34:40.944Z"
+  }
+]

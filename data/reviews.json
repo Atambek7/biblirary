@@ -1,0 +1,18 @@
+[
+  {
+    "id": "95ae6783-e45c-4239-8a69-905b8c417209",
+    "bookId": "words-of-edification",
+    "userName": "Atambek",
+    "rating": 5,
+    "text": "Отличная книга!! Советую всем",
+    "createdAt": "2026-04-15T16:45:14.267Z"
+  },
+  {
+    "id": "10595e9a-c285-4c30-9000-50ae179b1322",
+    "bookId": "crime-and-punishment",
+    "userName": "Шамилов",
+    "rating": 4,
+    "text": "Очень хорошая книга!",
+    "createdAt": "2026-05-17T04:35:05.854Z"
+  }
+]
